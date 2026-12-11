@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="./assets/animated-banner.svg" alt="Ananya Raj Animated Banner" width="100%" />
+\<p align="center">
+  <img src="./assets/banner.gif" alt="Ananya Raj Animated Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 - 🌐 Completed **Cisco-AICTE Virtual Internship (Jun – Aug 2026)** — built AI-assisted network troubleshooting workflows
 - 🤖 Exploring **AI, Machine Learning, Full-Stack App/Web Dev, and Cloud Technologies**
 - 🏆 **Active Hackathon Participant** (including Smart India Hackathon) — love building smart, scalable solutions with diverse teams
-- 🎧 Off-screen: Solving **Rubik's Cubes**, curating playlists on **Spotify**, and editing travel & mountain reels with tracks like *Safar*, *Humraah*, and *Rehbara* 🎲🎵
+- 🎧 Off-screen: Solving **Rubik's Cubes**, curating playlists on **Spotify**, and editing travel & mountain reels 🎲🎵
 
 ---
 
