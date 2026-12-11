@@ -1,6 +1,4 @@
-\<p align="center">
-  <img src="./assets/banner.gif" alt="Ananya Raj Animated Banner" width="100%" />
-</p>
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
