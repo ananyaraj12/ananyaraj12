@@ -1,5 +1,5 @@
 \<p align="center">
-  <img src="./assets/banner.gif" alt="Ananya Raj Animated Banner" width="100%" />
+  <img src="./assets/banner.gif" alt="Ananya Raj Animated Banner" width="90%" />
 </p>
 
 <p align="center">
