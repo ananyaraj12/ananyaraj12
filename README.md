@@ -1,4 +1,6 @@
-<h1 align="center">Hi 👋, I'm Ananya Raj</h1>
+<p align="center">
+  <img src="./assets/animated-banner.svg" alt="Ananya Raj Animated Banner" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -16,6 +18,7 @@
   <a href="https://instagram.com/anonya.a_" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
+  <img src="https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white" alt="Spotify" />
   <img src="https://komarev.com/ghpvc/?username=ananyaraj12&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
@@ -26,7 +29,7 @@
 - 🌐 Completed **Cisco-AICTE Virtual Internship (Jun – Aug 2026)** — built AI-assisted network troubleshooting workflows
 - 🤖 Exploring **AI, Machine Learning, Full-Stack App/Web Dev, and Cloud Technologies**
 - 🏆 **Active Hackathon Participant** (including Smart India Hackathon) — love building smart, scalable solutions with diverse teams
-- ⚡ Off-screen: **Rubik's Cube** solver & **Music** enthusiast 🎲🎵
+- 🎧 Off-screen: Solving **Rubik's Cubes**, curating playlists on **Spotify**, and editing travel & mountain reels with tracks like *Safar*, *Humraah*, and *Rehbara* 🎲🎵
 
 ---
 
