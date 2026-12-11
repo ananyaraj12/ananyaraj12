@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1a102b" />
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#00bbf9" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#9b5de5" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9b5de5" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0.45" />
+    </linearGradient>
+    <radialGradient id="psyHeadGrad" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="65%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#ca8a04" />
+    </radialGradient>
+    <radialGradient id="psyBodyGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="70%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#a16207" />
+    </radialGradient>
+    <linearGradient id="billGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <style>
+      .drift-slow {
+        animation: driftX 10s ease-in-out infinite alternate;
+      }
+      .drift-reverse {
+        animation: driftXRev 12s ease-in-out infinite alternate;
+      }
+      .float-cube {
+        animation: bobCube 5.5s ease-in-out infinite;
+        transform-origin: 185px 111px;
+      }
+      .psy-bob {
+        animation: psyBob 4.2s ease-in-out infinite;
+        transform-origin: 1020px 120px;
+      }
+      .psy-head-tilt {
+        animation: psyTilt 5.6s ease-in-out infinite;
+        transform-origin: 1020px 92px;
+      }
+      @keyframes driftX {
+        0% { transform: translateX(-25px); }
+        100% { transform: translateX(25px); }
+      }
+      @keyframes driftXRev {
+        0% { transform: translateX(25px); }
+        100% { transform: translateX(-25px); }
+      }
+      @keyframes bobCube {
+        0%, 100% { transform: translateY(0px) rotate(-4deg); }
+        50% { transform: translateY(-8px) rotate(4deg); }
+      }
+      @keyframes psyBob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes psyTilt {
+        0%, 100% { transform: rotate(0deg); }
+        35% { transform: rotate(-4deg); }
+        70% { transform: rotate(3.5deg); }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="220" rx="12" fill="url(#bgGrad)" />
+
+  <g class="drift-reverse">
+    <path d="M-80,145 C220,75 460,205 760,130 C980,75 1120,160 1280,115 L1280,220 L-80,220 Z" fill="url(#wave2)" />
+  </g>
+
+  <g class="drift-slow">
+    <path d="M-80,165 C240,115 480,210 780,145 C1000,98 1120,175 1280,135" fill="none" stroke="url(#wave1)" stroke-width="4" stroke-linecap="round" />
+    <path d="M-80,180 C260,135 500,215 800,160 C1010,120 1130,185 1280,150 L1280,220 L-80,220 Z" fill="url(#wave1)" opacity="0.22" />
+  </g>
+
+  
+  <g class="float-cube">
+    <polygon points="150,92 185,110 185,148 150,130" fill="#0ea5e9" stroke="#0b0f19" stroke-width="2" stroke-linejoin="round" />
+    <line x1="162" y1="98" x2="162" y2="136" stroke="#0b0f19" stroke-width="1.6" />
+    <line x1="173" y1="104" x2="173" y2="142" stroke="#0b0f19" stroke-width="1.6" />
+    <line x1="150" y1="105" x2="185" y2="123" stroke="#0b0f19" stroke-width="1.6" />
+    <line x1="150" y1="118" x2="185" y2="136" stroke="#0b0f19" stroke-width="1.6" />
+
+    <polygon points="185,110 220,92 220,130 185,148" fill="#a855f7" stroke="#0b0f19" stroke-width="2" stroke-linejoin="round" />
+    <line x1="197" y1="104" x2="197" y2="142" stroke="#0b0f19" stroke-width="1.6" />
+    <line x1="208" y1="98" x2="208" y2="136" stroke="#0b0f19" stroke-width="1.6" />
+    <line x1="185" y1="123" x2="220" y2="105" stroke="#0b0f19" stroke-width="1.6" />
+    <line x1="185" y1="136" x2="220" y2="118" stroke="#0b0f19" stroke-width="1.6" />
+
+    <polygon points="185,74 220,92 185,110 150,92" fill="#2dd4bf" stroke="#0b0f19" stroke-width="2" stroke-linejoin="round" />
+    <line x1="167" y1="83" x2="202" y2="101" stroke="#0b0f19" stroke-width="1.6" />
+    <line x1="167" y1="101" x2="202" y2="83" stroke="#0b0f19" stroke-width="1.6" />
+  </g>
+
+  
+  <g class="psy-bob">
+    <ellipse cx="1020" cy="176" rx="34" ry="6" fill="#020617" opacity="0.55" />
+
+    <path d="M1046,154 Q1064,148 1068,136 Q1056,138 1044,146 Z" fill="url(#psyBodyGrad)" stroke="#1c1917" stroke-width="2" stroke-linejoin="round" />
+
+    <ellipse cx="1003" cy="170" rx="11" ry="5" fill="url(#billGrad)" stroke="#1c1917" stroke-width="1.8" />
+    <ellipse cx="1037" cy="170" rx="11" ry="5" fill="url(#billGrad)" stroke="#1c1917" stroke-width="1.8" />
+
+    <path d="M990,124 C982,138 984,158 996,166 C1010,173 1030,173 1044,166 C1056,158 1058,138 1050,124 Z" fill="url(#psyBodyGrad)" stroke="#1c1917" stroke-width="2.2" stroke-linejoin="round" />
+    <ellipse cx="1020" cy="147" rx="17" ry="15" fill="#fef9c3" opacity="0.25" />
+
+    <path d="M989,130 C975,123 971,111 978,106 C983,103 989,108 992,118" fill="url(#psyBodyGrad)" stroke="#1c1917" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1051,130 C1065,123 1069,111 1062,106 C1057,103 1051,108 1048,118" fill="url(#psyBodyGrad)" stroke="#1c1917" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <g class="psy-head-tilt">
+      <path d="M1012,67 C1004,53 995,49 990,53" fill="none" stroke="#facc15" stroke-width="3.2" stroke-linecap="round" />
+      <path d="M1020,66 C1021,49 1018,41 1014,39" fill="none" stroke="#fef08a" stroke-width="3.4" stroke-linecap="round" />
+      <path d="M1028,67 C1036,53 1045,49 1050,53" fill="none" stroke="#eab308" stroke-width="3.2" stroke-linecap="round" />
+
+      <ellipse cx="1020" cy="94" rx="28" ry="26" fill="url(#psyHeadGrad)" stroke="#1c1917" stroke-width="2.2" />
+      <ellipse cx="998" cy="101" rx="6" ry="3.5" fill="#fef9c3" opacity="0.35" />
+      <ellipse cx="1042" cy="101" rx="6" ry="3.5" fill="#fef9c3" opacity="0.35" />
+
+      <ellipse cx="1008" cy="88" rx="6.5" ry="7.5" fill="#ffffff" stroke="#1c1917" stroke-width="1.8" />
+      <ellipse cx="1032" cy="88" rx="6.5" ry="7.5" fill="#ffffff" stroke="#1c1917" stroke-width="1.8" />
+      <circle cx="1008.5" cy="89" r="3.4" fill="#18181b" />
+      <circle cx="1031.5" cy="89" r="3.4" fill="#18181b" />
+      <circle cx="1007.2" cy="87.4" r="1.4" fill="#ffffff" />
+      <circle cx="1030.2" cy="87.4" r="1.4" fill="#ffffff" />
+      <path d="M1002,80 Q1008,82 1013,80" fill="none" stroke="#854d0e" stroke-width="1.5" stroke-linecap="round" />
+      <path d="M1027,80 Q1032,82 1038,80" fill="none" stroke="#854d0e" stroke-width="1.5" stroke-linecap="round" />
+
+      <path d="M1002,102 C1002,97 1038,97 1038,102 C1041,106 1038,113 1020,114 C1002,113 999,106 1002,102 Z" fill="url(#billGrad)" stroke="#1c1917" stroke-width="2" stroke-linejoin="round" />
+      <ellipse cx="1014" cy="102" rx="1.6" ry="1" fill="#78350f" />
+      <ellipse cx="1026" cy="102" rx="1.6" ry="1" fill="#78350f" />
+      <path d="M1004,107 Q1020,110 1036,107" fill="none" stroke="#78350f" stroke-width="1.7" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <text x="600" y="96" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Ubuntu, Cantarell, sans-serif" font-size="40" font-weight="700" letter-spacing="2">
+    ANANYA RAJ
+  </text>
+  <text x="600" y="132" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="16">
+    Software Engineer &amp; App Developer  |  KIIT Bhubaneswar
+  </text>
+</svg>
