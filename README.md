@@ -26,7 +26,6 @@
 
 ### 🚀 About Me
 - 🎓 Pursuing **B.Tech** at **Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar**
-- 🌐 Completed **Cisco-AICTE Virtual Internship (Jun – Aug 2026)** — built AI-assisted network troubleshooting workflows
 - 🤖 Exploring **AI, Machine Learning, Full-Stack App/Web Dev, and Cloud Technologies**
 - 🏆 **Active Hackathon Participant** (including Smart India Hackathon) — love building smart, scalable solutions with diverse teams
 - 🎧 Off-screen: Solving **Rubik's Cubes**, curating playlists on **Spotify**, and editing travel & mountain reels 🎲🎵
